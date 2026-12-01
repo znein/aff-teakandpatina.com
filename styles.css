@@ -219,3 +219,18 @@ h1, h2, h3, .tile-text strong { font-family: "Newsreader", Georgia, "Times New R
 .logo-word em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; color: var(--accent); margin: 0 1px; }
 .logo span { color: inherit; }
 .logo-word em { color: var(--accent); }
+
+/* Kit lists: what you'll need, inside the guides (Amazon search links + store links) */
+.kit { background: var(--card); border-radius: var(--radius); padding: 22px 24px; margin: 28px 0; box-shadow: 0 2px 14px rgba(60, 40, 20, .06); }
+.kit h3 { margin: 0 0 4px; }
+.kit-list { list-style: none; padding: 0; margin: 0; }
+.kit-list li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 0; border-top: 1px solid var(--border); }
+.kit-list li:first-child { border-top: 0; }
+.kit-list strong { display: block; }
+.kit-list span { display: block; color: var(--muted); font-size: 15px; }
+.kit-list a { white-space: nowrap; font-weight: 600; }
+.kit-fine { font-size: 13px; color: var(--muted) !important; margin: 10px 0 0; }
+@media (max-width: 640px) {
+  .kit { padding: 18px; }
+  .kit-list li { flex-direction: column; align-items: flex-start; gap: 4px; }
+}

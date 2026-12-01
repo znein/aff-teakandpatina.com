@@ -19,5 +19,5 @@ window.AFFILIATE = {
   deepLinkTemplate: "https://www.awin1.com/cread.php?awinmid=123626&awinaffid=2085789&clickref={clickref}&ued={url}",
   // Amazon Associates tracking ID for this site (e.g. "abc1x2y3z-20"), added as ?tag= to every
   // <a data-amazon> link. Leave "" until the site has its own tracking ID.
-  amazonTag: ""
+  amazonTag: "tea3n5q0p-20"
 };
